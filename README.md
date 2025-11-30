@@ -1,1 +1,1 @@
-# wave_interference
+# projectile_simulator
